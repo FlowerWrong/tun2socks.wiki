@@ -1,5 +1,17 @@
 Welcome to the tun2socks wiki!
 
+## dns mode
+
+#### fake(default)
+
+Tun2socks created a dns server on 0.0.0.0:53. It will reply depend on rules. If a domain is proxied, it will reply a faked ip, eg hijack www.google.com -> 198.18.26.133. And then all flow with faked ip will redirect to socks5. And real ip will be routed to default gateway.
+
+#### udp_relay_via_socks5
+
+This mode often worked with `route` table. For example [ip2socks/darwin_setup_utun.sh](https://github.com/FlowerWrong/ip2socks/blob/master/scripts/darwin_setup_utun.sh). If you set you dns to 8.8.8.8, and route it via proxy. Then all dns query will be redirect to socks5 udp tunnel.
+
+NOTE: darwin does not support batch route. You can use the modify [one](https://github.com/FlowerWrong/network_cmds), [compiled version](https://github.com/FlowerWrong/ip2socks/blob/master/scripts/route).
+
 ## android
 
 1. root you android device
