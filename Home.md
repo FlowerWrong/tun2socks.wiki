@@ -30,3 +30,8 @@ cd /data/local/tmp/
 
 5. change your dns server to `127.0.0.1`
 6. ok
+
+## Windows Vista and above, does not support windows xp
+
+You must install [tap-windows-9.21.2.exe](https://openvpn.net/index.php/open-source/downloads.html) first. And then just start it.
+
