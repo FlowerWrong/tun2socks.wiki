@@ -33,5 +33,7 @@ cd /data/local/tmp/
 
 ## Windows Vista and above, does not support windows xp
 
-You must install [tap-windows-9.21.2.exe](https://openvpn.net/index.php/open-source/downloads.html) first. And then just start it.
+You must install [tap-windows-9.21.2.exe](https://openvpn.net/index.php/open-source/downloads.html) first. And then start it with `administrator` command like `tun2socks_windows_64.exe --config=config.ini`.
+
+NOTE: you must start cmd.exe with `administrator`.
 
