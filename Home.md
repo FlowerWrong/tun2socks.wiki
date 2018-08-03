@@ -14,6 +14,8 @@ This mode worked with `route` table, so rules are useless, it will use the defau
 
 NOTE: darwin does not support batch route. You can use the modify [one](https://github.com/FlowerWrong/network_cmds), [compiled version](https://github.com/FlowerWrong/ip2socks/blob/master/scripts/route).
 
+![udp_relay_via_socks5 mode](https://user-images.githubusercontent.com/5362640/43622029-d3979f4e-970c-11e8-9100-471226327980.png)
+
 ## android
 
 1. root you android device
