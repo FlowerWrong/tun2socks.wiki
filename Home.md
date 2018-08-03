@@ -6,6 +6,8 @@ Welcome to the tun2socks wiki!
 
 This mode worked with rules. Tun2socks created a dns server on 0.0.0.0:53. It will reply depend on rules. If a domain is proxied, the dns server will reply a faked ip, eg `hijack www.google.com -> 198.18.26.133`. And then all flow with faked ip will be redirected to socks5. And others will be routed to default gateway.
 
+![fake mode](https://user-images.githubusercontent.com/5362640/43621287-2cfe2bc4-9709-11e8-9e28-01746a5a7ab5.png)
+
 #### udp_relay_via_socks5
 
 This mode worked with `route` table, so rules are useless, it will use the default proxy for tcp, and udp proxy is the configed one. For example [ip2socks/darwin_setup_utun.sh](https://github.com/FlowerWrong/ip2socks/blob/master/scripts/darwin_setup_utun.sh). If you set your system dns server to 8.8.8.8, and route it via proxy. Then all dns query will be redirected to socks5 udp tunnel.
